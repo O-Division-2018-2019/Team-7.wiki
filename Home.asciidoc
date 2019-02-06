@@ -6,10 +6,6 @@ This paper presents a history of robotic musical instruments that are performed 
 
 1.The kind of information we have searched:
 
-INTERNET
-
-https://en.wikipedia.org/wiki/Compressorhead
-
 Compressorhead is a project of Berlin-based artist Frank Barnes and collaborators Markus Kolb and Stock Plum consisting of a robot band that plays on real electric and acoustic instruments. The robots are made from recycled parts and are controlled by a MIDI sequencer. 
 
 https://en.wikipedia.org/wiki/Don_Cuco_El_Guapo
@@ -97,7 +93,9 @@ A MIDI controller is a device that lets you control a whole set of virtual instr
 Components:
 
 ARDUINO
- 
+
+https://www.elprocus.com/wp-content/uploads/2016/09/Arduino-Mega-R3-Board.png
+
 Arduino board designs use a variety of microprocessors and controllers. The boards are equipped with sets of digital and analog input/output (I/O) pins that may be interfaced to various expansion boards or breadboards (shields) and other circuits. The boards feature serial communications interfaces, including Universal Serial Bus (USB) on some models, which are also used for loading programs from personal computers. The microcontrollers are typically programmed using a dialect of features from the programming languages C and C++. In addition to using traditional compiler toolchains, the Arduino project provides an integrated development environment (IDE) based on the Processing language project. 
 
 
@@ -127,6 +125,8 @@ Stepper Motor Drive
 The EasyDriver is a simple to use stepper motor driver, compatible with anything that can output a digital 0 to 5V pulse (or 0 to 3.3V pulse if you solder SJ2 closed on the EasyDriver). EasyDriver requires a 7V to 20V supply to power the motor and can power any voltage of stepper motor. The EasyDriver has an on board voltage regulator for the digital interface that can be set to 5V or 3.3V. 
 
 Breadboard
+
+https://www.mgsuperlabs.co.in/estore/image/cache/data/MGSL/GL-12_Breadboard-500x500.jpg
 
 A breadboard is a construction base for prototyping of electronics. Originally it was literally a bread board, a polished piece of wood used for slicing bread[. In the 1970s the solderless breadboard (a.k.a. plugboard, a terminal array board) became available and nowadays the term "breadboard" is commonly used to refer to these. 
 
