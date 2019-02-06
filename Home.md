@@ -157,12 +157,11 @@ Adapter
 
 An ,DC adapter is a type of external power supply, often enclosed in a case similar to an AC plug. Other common names include plug pack, plug-in adapter, adapter block, domestic mains adapter, line power adapter, wall wart, power brick, and power adapter. Adapters for battery-powered equipment may be described as chargers or rechargers. 
 
-|S.no|componants or parts used |Mecaninism/working Priciple Identified       |
-|-----|-------------------------|---------------------------------------------|
-||electrical/mechanical||
+|S.no|componants or parts used |Mecaninism/working Priciple Identified|
+|----|-------------------------|--------------------------------------|
 |1|Arduino|Required for programming and controlling|
 |2|Adaptor|Used to supply required amount of electricity|
-|3||motor driver|Used for mechanical rotations|
+|3|motor driver|Used for mechanical rotations|
 |4|bread board |used to connect all the wires|                                                                |5|Wires|Used to connect various components|                                                                        |6|battery Plug|Plug is used to get the electricity|
 |7|Battery 9V|used as a source of electricity|              |
 |8|switches|Used to connect and disconnect the circuits|
