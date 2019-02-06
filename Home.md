@@ -5,14 +5,14 @@ HISTORY:
 This paper presents a history of robotic musical instruments that are performed by motors, solenoids, and gears. Automatic mechanical musical instruments from pianos, to turntables, to percussion, to plucked and bowed strings to wind and horns are presented. Quotes from interviews with a number of artists, engineers, and scientists who have built robotic instruments are included. Personal motivations, skill required for building musical robots, as well as future directions of the field of study are also discussed.
 
 1.The kind of information we have searched:
+ 
+Wikipedia:
 
 Compressorhead is a project of Berlin-based artist Frank Barnes and collaborators Markus Kolb and Stock Plum consisting of a robot band that plays on real electric and acoustic instruments. The robots are made from recycled parts and are controlled by a MIDI sequencer. 
-
 https://en.wikipedia.org/wiki/Don_Cuco_El_Guapo
 
 "Don Cuco El Guapo" is a pianist robot designed and built at the department of microelectronics of the Universidad Autónoma de Puebla, Mexico in 1992.
 The exterior of the robot was designed by sculptor Gloria Erika Weimer and is made of a crystal clear plastic, its body is 1.97 m tall and weighs 130 kg. 
-
 http://guyhoffman.com/shimon-robotic-musician/
 
 Shimon is a robotic musician built to explore and research robotic musical improvisation in human-robot joint ensembles.The robot is used in research at the Georgia Institute of Technology, and in musical performances worldwide.
@@ -59,7 +59,7 @@ The Robotic Drumming Third Arm project explores how a shared control paradigm be
 View a video of the project here
 
 
- https://youtu.be/TZDMVy9HJSU
+https://youtu.be/TZDMVy9HJSU
 
 The device works like this: there’s a dial that you turn to select notes (naturals and sharps only), and a button that you click whenever you want to record the current note. A blank note exists for when you want a one-beat rest.
 
@@ -67,7 +67,7 @@ The device works like this: there’s a dial that you turn to select notes (natu
 
 If you’re looking for a clean and straightforward library that lets you play a melody line with your Arduino, this is the one you want. It’s a single source file (actually, a pair of .CPP and .H files that act as one unit) that you include in your Arduino code. Simple to set up and easy to use.
 
-4. https://youtu.be/Ttm62RBdOuo
+ https://youtu.be/Ttm62RBdOuo
 
 This project is sort of a two-in-one: two different applications that are based on the same concept. The gist of it is that you hook up a dozen or so aluminum cans to an Arduino, andeach can produces a different sound or clip when touched.
 
@@ -93,13 +93,15 @@ A MIDI controller is a device that lets you control a whole set of virtual instr
 Components:
 
 ARDUINO
-
+![](https://www.bing.com/images/search?view=detailV2&ccid=PE4x24n1&id=067F32013EDE4D94908AEB29663A23D4363C4DF9&thid=OIP.PE4x24n17bSK9IngmjVGIwHaE3&mediaurl=http%3a%2f%2farduino.cc%2fen%2fuploads%2fMain%2fArduinoMega2560_R3_Front.jpg&exph=1183&expw=1800&q=aurdino&simid=608027987397902450&selectedIndex=7)
 https://www.elprocus.com/wp-content/uploads/2016/09/Arduino-Mega-R3-Board.png
 
 Arduino board designs use a variety of microprocessors and controllers. The boards are equipped with sets of digital and analog input/output (I/O) pins that may be interfaced to various expansion boards or breadboards (shields) and other circuits. The boards feature serial communications interfaces, including Universal Serial Bus (USB) on some models, which are also used for loading programs from personal computers. The microcontrollers are typically programmed using a dialect of features from the programming languages C and C++. In addition to using traditional compiler toolchains, the Arduino project provides an integrated development environment (IDE) based on the Processing language project. 
 
 
 IR Sensor:
+
+![](https://www.google.co.in/imgres?imgurl=https%3A%2F%2Fd3b8hk1o42ev08.cloudfront.net%2Fwp-content%2Fuploads%2F2018%2F07%2Fir-sensor.jpg&imgrefurl=https%3A%2F%2Fengineering.eckovation.com%2F10-ir-sensor-projects-that-you-can-do%2F&docid=nYrIT0bO8IrigM&tbnid=5CT10wrCFYwPuM%3A&vet=10ahUKEwjVmJvY2KfgAhWViHAKHYzNBVkQMwhqKAEwAQ..i&w=500&h=393&bih=763&biw=1536&q=ir%20sensor&ved=0ahUKEwjVmJvY2KfgAhWViHAKHYzNBVkQMwhqKAEwAQ&iact=mrc&uact=8)
 
 An infrared sensor is an electronic device, that emits in order to sense some aspects of the surroundings. An IR sensor can measure the heat of an object as well as detects the motion.These types of sensors measures only infrared radiation, rather than emitting it that is called as a passive IR sensor.
 
