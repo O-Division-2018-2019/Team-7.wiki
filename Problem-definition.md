@@ -1,1 +1,88 @@
-i am going to put  
+# ROBOT MUSICIAN
+## Case study
+
+ 1. Need Statement:"ROBOT MUSICIAN"
+
+1.  Designers: Vishwajitt S Kamat , Sunil S Vijapur , Suhas S N , Vinay Mathad
+
+1.  client: Vinay sir
+
+1.  User:Professionals
+
+
+|Questions such as                                                     |Answers     |objective/constraint/function|                       
+|----------------------------------------------------------------------|-------|---|            
+|Which is instruments do you want to play?                            |Drum|O|
+|Do you want the product to be portable?                              |YES|O|                       
+|where do you want to use it?                                         |Indoor |O|
+|For which need do you want the product to be designed?               | Professional |O|
+|What is the budget for the robot?                                    | 4000 rupees|C|
+|What should be the size of the product?                              | 40cm in length 20 cm in width 20 cm in height|C|
+|What audio range do you want?                                        |2 m radius|C|
+|What is the time constraint do you want?                             |3 months|C|
+|what should be the weight of the product?                              |600 gram |C|
+|Do you want a wireless control ?                                     | yes|F|
+|what type of beats do you want?                                      |Want 2 beats(two instruments played at once) |F|
+|What should be the range from which the robot can be controlled? |   5 m radius                   |F|
+|Do you want to control the volume of the robot | yes|F|
+|Do you want to control speed of the beat|yes|F|
+
+PCC TABLES:
+
+|SCORE|OBJECTIVES        |INSTUMENTS TO PLAY|PORTABLE|PLACE|TYPE OF USER|
+|-----|------------------|------------------|--------|-----|------------|         
+|  3  |INSTUMENTS TO PLAY|        -         |    1   |  1  |     1      |
+|  2  |PORTABLE          |       0          |    -   |  1  |     1      |
+|  1  |PLACE             |       0          |    0   |  -  |     1      |
+|  0  |TYPE OF USER      |       0          |    0   |  0  |     -      | 
+
+Rank:
+
+1. Instrument to play
+1. portable
+1. place
+1. Type of user
+
+Problem Definition Version 1.1
+
+To design a robotic drum  which is portable and used indoor and by professionals.
+
+|Score|Constraints|Budget|size|audio range|time|Weight|
+|-----|-----------|------|----|-----------|----|------|      
+|  4  |Budget     | -    |  1 |  1        | 1  |  1   |
+|  3  |Size       |  0   | -  |  1        | 1  |  1   |
+|  1  |AudioRange |  0   |  0 |   -       | 0  |  1   |
+|  0  |time       |  0   |  0 |  0        | -  |  0   |
+|  2  |Weight     |  0   |  0 |  0        | 1  |  -   |
+
+ Rank:
+
+1. Budget
+1. Size
+1. Weight
+1. Audio range
+1. Time
+
+Problem Definition Version 1.2
+
+To design a robotic drum which is portable and made for indoor play which of specified size and audible around 2 meters which can be used by professionals in a given time and budget constraint. 
+
+|Score|Functions    |wireless|no.of sticks|range|volume control|speed of beat|
+|-----|-------------|--------|------------|-----|---------------|-------------|
+|  4  |wireless     |    -   |     1      |  1  |  1            |      1      |
+|  3  |beat         |   0    |    -       |  1  |  1            |      1      |
+|  1  |range        |   0    |     0      |  -  |  0            |      1      |
+|  2  |volume control|   0   |     0      |  1  |  -            |      1      |
+|  0  |speed of beat|   0    |     0      |  0  |  0            |      -      |
+
+Rank:
+
+1. wireless
+1. Beat
+1. volume control
+1. range
+1. speed of beat
+
+Problem Definition Version 1.3
+
+To design wireless control robotic drum of two beats which is portable and made for indoor play which is of specified size and can be operated within a 5 meters with audibility around 2 meters used by professionals in a given time and budget constraint.
