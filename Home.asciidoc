@@ -5,6 +5,7 @@ HISTORY:
 This paper presents a history of robotic musical instruments that are performed by motors, solenoids, and gears. Automatic mechanical musical instruments from pianos, to turntables, to percussion, to plucked and bowed strings to wind and horns are presented. Quotes from interviews with a number of artists, engineers, and scientists who have built robotic instruments are included. Personal motivations, skill required for building musical robots, as well as future directions of the field of study are also discussed.
 
 1.The kind of information we have searched:
+
 INTERNET
 
 https://en.wikipedia.org/wiki/Compressorhead
@@ -17,29 +18,41 @@ https://en.wikipedia.org/wiki/Don_Cuco_El_Guapo
 The exterior of the robot was designed by sculptor Gloria Erika Weimer and is made of a crystal clear plastic, its body is 1.97 m tall and weighs 130 kg. 
 
 http://guyhoffman.com/shimon-robotic-musician/
+
 Shimon is a robotic musician built to explore and research robotic musical improvisation in human-robot joint ensembles.The robot is used in research at the Georgia Institute of Technology, and in musical performances worldwide.
 
 YOUTUBE:
 
 https://www.youtube.com/watch?v=l8MQtD2K5zE
-  From this video we got an idea how to make a Arduino drum.
+ 
+ From this video we got an idea how to make a Arduino drum.
+
 https://www.youtube.com/watch?v=FbwL-h7cv9ss
+
 From this video we got some new ideas on how to make robotic drum.
+
 https://youtu.be/yVFCHJHbAQQ
+
 This is sensor-based project, except this one relies on ambient light rather than physical touch. Specifically, light-dependent resistors (LDRs) are used to “read” light levels, and these readings are converted into musical notes.
+
 https://youtu.be/gd1DbiTWmHo
+
 It is a single source file that you include in your Arduino code. Simple to set up and easy to use.
 
 E-JOURNAL
 
 https://dl.acm.org/citation.cfm?id=1514152
+
 The paper introduces Shimon: a socially interactive and improvisational robotic marimba player. It presents the interaction schemes used by Shimon in the realization of an interactive musical jam session among human and robotic musicians.
 
 https://www.liebertpub.com/doi/abs/10.1089/end.2007.9905
+
 The purpose of this study was to determine whether music experience enhances the acquisition of robotic surgical skills.
 
 https://www.inderscience.com/jhome.php?jcode=ijimr
+
 This provides the basic information on robot . This is important because of the  ubiquitous nature of intelligent machines and their increasing impact on society. 
+
 EXISTING SOLUTIONS:
 
 http://www.gtcmt.gatech.edu/robotic-musicianship-projects
@@ -50,10 +63,11 @@ The Robotic Drumming Third Arm project explores how a shared control paradigm be
 View a video of the project here
 
 
-2. https://youtu.be/TZDMVy9HJSU
+ https://youtu.be/TZDMVy9HJSU
 
 The device works like this: there’s a dial that you turn to select notes (naturals and sharps only), and a button that you click whenever you want to record the current note. A blank note exists for when you want a one-beat rest.
-3. https://youtu.be/gd1DbiTWmHo
+
+  https://youtu.be/gd1DbiTWmHo
 
 If you’re looking for a clean and straightforward library that lets you play a melody line with your Arduino, this is the one you want. It’s a single source file (actually, a pair of .CPP and .H files that act as one unit) that you include in your Arduino code. Simple to set up and easy to use.
 
@@ -64,10 +78,12 @@ This project is sort of a two-in-one: two different applications that are based 
 DIY -PROJECTS:
 
 https://www.youtube.com/watch?v=DBqdnujBSpI
+
 The device is a robot that can play a fully automated acustic guitar. 
 The commands are transmitted by an android smartphone,that by the means of a terminal Bluetooth send the code to Arduino, this code corresponds to the song to perform. Arduino decodes the received code and processes the program corresponding to one of the tasks stored in memory, providing the actuators (motor steppers and servomotors) the necessary instructions for the correct function of the robot. The guitar is placed horizontally on a smooth and regular surface where all the handcrafted supports are to support the various actuators.
 
 https://youtu.be/aHDsutNMfXo
+
 This video give the basic information on robotic musicians.
 
 https://www.youtube.com/watch?v=OsWgTTySJlEE
@@ -141,15 +157,18 @@ Adapter
 
 An ,DC adapter is a type of external power supply, often enclosed in a case similar to an AC plug. Other common names include plug pack, plug-in adapter, adapter block, domestic mains adapter, line power adapter, wall wart, power brick, and power adapter. Adapters for battery-powered equipment may be described as chargers or rechargers. 
 
-
-
-|sl.no|componants or parts used|Mecaninism/working Priciple Identified|
-|-----|------------------------|---------------------------------------|
-||electrical/mechanical||
-|1|Arduino|                   |Required for programming and controlling|
-|2|Adaptor|                   |Used to supply required amount of electricity|
-|3|       | motor driver      |Used for mechanical rotations|
-|4|       |         |used to                              |
+|sl.no|componants or parts used |Mecaninism/working Priciple Identified       |
+|-----|-------------------------|---------------------------------------------|
+|     |electrical/mechanical    |                                             |
+|  1  |Arduino     |            |Required for programming and controlling     |
+|  2  |Adaptor     |            |Used to supply required amount of electricity|
+|  3  |            |motor driver|Used for mechanical rotations                |
+|  4  |bread board |            |used to connect all the electronic components|                              |  5  |jumper/wires|            |Wires to connect various components          |
+|  6  |abttery Plug|            |Plug is used to get the electricity          |
+|  7  |Battery 9V  |            |used as a source of electricity              |
+|  8  |switches    |            |Used to connect and disconnect the circuits  |
+|  9  |led         |            |used as an indicator                         |
+|  10 |            |servo motor |used in mechanical rotations                 |
 
 Direct solutions
 
@@ -171,9 +190,12 @@ WEB PAGE:
 Washington Post. Scientists Created a Three-Armed Cyborg to Play the Drums Like No Human Can. February 18, 2016[1]
 •	CNET. Robotic limb Turns Drummer Into Three-Armed Musical Cyborg. February 19, 2016[1]
 •	IEEE Spectrum. Cybernetic Third Arm Makes Drummers Even More Annoying. February 18, 2016[1].
-ARTICLE: Robotics, Volume 3, Issue 2, June 1987, pp. 143-155, https://www.sciencedirect.com/science/article/pii/0167849387900027
+ARTICLE: Robotics, Volume 3, Issue 2, June 1987, pp. 143-155, 
+
+https://www.sciencedirect.com/science/article/pii/0167849387900027
 
 YOUTUBE:
+
 https://www.sciencedirect.com/science/article/pii/0167849387900027
 https://www.sciencedirect.com/science/article/pii/0167849387900027
 
