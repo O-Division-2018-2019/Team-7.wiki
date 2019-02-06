@@ -1,6 +1,6 @@
 Gathering pertinent information
 
-HISTORY:
+History:
 
 This paper presents a history of robotic musical instruments that are performed by motors, solenoids, and gears. Automatic mechanical musical instruments from pianos, to turntables, to percussion, to plucked and bowed strings to wind and horns are presented. Quotes from interviews with a number of artists, engineers, and scientists who have built robotic instruments are included. Personal motivations, skill required for building musical robots, as well as future directions of the field of study are also discussed.
 
@@ -8,7 +8,7 @@ This paper presents a history of robotic musical instruments that are performed 
  
 Wikipedia:
 
-Compressorhead is a project of Berlin-based artist Frank Barnes and collaborators Markus Kolb and Stock Plum consisting of a robot band that plays on real electric and acoustic instruments. The robots are made from recycled parts and are controlled by a MIDI sequencer. 
+Compressor head is a project of Berlin-based artist Frank Barnes and collaborators Markus Kolb and Stock Plum consisting of a robot band that plays on real electric and acoustic instruments. The robots are made from recycled parts and are controlled by a MIDI sequencer. 
 https://en.wikipedia.org/wiki/Don_Cuco_El_Guapo
 
 "Don Cuco El Guapo" is a pianist robot designed and built at the department of microelectronics of the Universidad Autónoma de Puebla, Mexico in 1992.
@@ -16,6 +16,8 @@ The exterior of the robot was designed by sculptor Gloria Erika Weimer and is ma
 http://guyhoffman.com/shimon-robotic-musician/
 
 Shimon is a robotic musician built to explore and research robotic musical improvisation in human-robot joint ensembles.The robot is used in research at the Georgia Institute of Technology, and in musical performances worldwide.
+https://youtu.be/0YpZnVCiMiU
+
 
 YOUTUBE:
 
@@ -35,6 +37,7 @@ https://youtu.be/gd1DbiTWmHo
 
 It is a single source file that you include in your Arduino code. Simple to set up and easy to use.
 
+
 E-JOURNAL
 
 https://dl.acm.org/citation.cfm?id=1514152
@@ -48,6 +51,7 @@ The purpose of this study was to determine whether music experience enhances the
 https://www.inderscience.com/jhome.php?jcode=ijimr
 
 This provides the basic information on robot . This is important because of the  ubiquitous nature of intelligent machines and their increasing impact on society. 
+
 
 EXISTING SOLUTIONS:
 
@@ -63,13 +67,14 @@ https://youtu.be/TZDMVy9HJSU
 
 The device works like this: there’s a dial that you turn to select notes (naturals and sharps only), and a button that you click whenever you want to record the current note. A blank note exists for when you want a one-beat rest.
 
-  https://youtu.be/gd1DbiTWmHo
+https://youtu.be/gd1DbiTWmHo
 
-If you’re looking for a clean and straightforward library that lets you play a melody line with your Arduino, this is the one you want. It’s a single source file (actually, a pair of .CPP and .H files that act as one unit) that you include in your Arduino code. Simple to set up and easy to use.
+If you are looking for a clean and straightforward library that lets you play a melody line with your Arduino, this is the one you want. It’s a single source file (actually, a pair of .CPP and .H files that act as one unit) that you include in your Arduino code. Simple to set up and easy to use.
 
- https://youtu.be/Ttm62RBdOuo
+https://youtu.be/Ttm62RBdOuo
 
 This project is sort of a two-in-one: two different applications that are based on the same concept. The gist of it is that you hook up a dozen or so aluminum cans to an Arduino, andeach can produces a different sound or clip when touched.
+
 
 DIY -PROJECTS:
 
@@ -90,74 +95,97 @@ https://hardtech.tv/arduino/diy-music-studio/
 
 A MIDI controller is a device that lets you control a whole set of virtual instruments with a few simple buttons. Basically, this device can turn you into a self-made DJ. 
 
+
 Components:
 
-ARDUINO
-![](https://www.bing.com/images/search?view=detailV2&ccid=PE4x24n1&id=067F32013EDE4D94908AEB29663A23D4363C4DF9&thid=OIP.PE4x24n17bSK9IngmjVGIwHaE3&mediaurl=http%3a%2f%2farduino.cc%2fen%2fuploads%2fMain%2fArduinoMega2560_R3_Front.jpg&exph=1183&expw=1800&q=aurdino&simid=608027987397902450&selectedIndex=7)
-https://www.elprocus.com/wp-content/uploads/2016/09/Arduino-Mega-R3-Board.png
+ARDUINO:
+
+![aurdino](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSi8GPToEs7omCkwtDWBWoC0XsJfvBLUwiaGZ5WiFA1jnyIEAQ)
 
 Arduino board designs use a variety of microprocessors and controllers. The boards are equipped with sets of digital and analog input/output (I/O) pins that may be interfaced to various expansion boards or breadboards (shields) and other circuits. The boards feature serial communications interfaces, including Universal Serial Bus (USB) on some models, which are also used for loading programs from personal computers. The microcontrollers are typically programmed using a dialect of features from the programming languages C and C++. In addition to using traditional compiler toolchains, the Arduino project provides an integrated development environment (IDE) based on the Processing language project. 
 
 
 IR Sensor:
 
-![](https://www.google.co.in/imgres?imgurl=https%3A%2F%2Fd3b8hk1o42ev08.cloudfront.net%2Fwp-content%2Fuploads%2F2018%2F07%2Fir-sensor.jpg&imgrefurl=https%3A%2F%2Fengineering.eckovation.com%2F10-ir-sensor-projects-that-you-can-do%2F&docid=nYrIT0bO8IrigM&tbnid=5CT10wrCFYwPuM%3A&vet=10ahUKEwjVmJvY2KfgAhWViHAKHYzNBVkQMwhqKAEwAQ..i&w=500&h=393&bih=763&biw=1536&q=ir%20sensor&ved=0ahUKEwjVmJvY2KfgAhWViHAKHYzNBVkQMwhqKAEwAQ&iact=mrc&uact=8)
+![IR Sensor](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRSzgBvfUm8Le_HRdM-8HLD2gC0j_aeS_yc1GPRDFk_JuBg6K-n)
 
 An infrared sensor is an electronic device, that emits in order to sense some aspects of the surroundings. An IR sensor can measure the heat of an object as well as detects the motion.These types of sensors measures only infrared radiation, rather than emitting it that is called as a passive IR sensor.
 
-DC Motor
+DC Motor:
+
+![DC-Motor](https://d2drzakx2pq6fl.cloudfront.net/production/products/14427/large/r140-1-dot-5-3v-10000-rpm-brushed-dc-motor-6128352716.jpg?1525930390)
 
 A DC motor is any of a class of rotary electrical machines that converts direct current electrical energy into mechanical energy. The most common types rely on the forces produced by magnetic fields. Nearly all types of DC motors have some internal mechanism, either electromechanical or electronic, to periodically change the direction of current flow in part of the motor. 
 
-Wire Cutter
+Wire Cutter:
+
+![Wire Cutter](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRjXIgGjU4RXFB8Jvfv5eB-FCJ4fJ-8NjvaA8BkHg-nfdQX36PBDw)
 
 A US-style simple manual wire stripper is a pair of opposing blades much like scissors or wire cutters. The addition of a center notch makes it easier to cut the insulation without cutting the wire. This type of wire stripper is used by rotating it around the insulation while applying pressure in order to make a cut around the insulation. 
 
-RESISTANCE BOX 
+RESISTANCE BOX: 
 
-Definition: The box which contains the resistors of different values for estimating and comparing the resistance is known as the resistance box. The accuracy of the resistance box is very high. The main application of the resistance box is to control the specific value of current to flow through the circuit.
+![Resistance box](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTDkY5WLzIYXwqcfBee9kTjhA38CtBmiCW53Ipzse5rMWDQERHOrw)
 
-Stepper motor
+The box which contains the resistors of different values for estimating and comparing the resistance is known as the resistance box. The accuracy of the resistance box is very high. The main application of the resistance box is to control the specific value of current to flow through the circuit.
+
+Stepper motor:
+
+![Stepper motor](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQr3iRoFewpvmhRCc0-gmTKAmUHivgJoxORZgdDldzIyTeJsJqHuw)
 
 A stepper motor or step motor or stepping motor is a brushless DC electric motor that divides a full rotation into a number of equal steps. The motor's position can then be commanded to move and hold at one of these steps without any position sensor for feedback (an open-loop controller), as long as the motor is carefully sized to the application in respect to torque and speed. 
 Switched reluctance motors are very large stepping motors with a reduced pole count, and generally are closed-loop commutated. 
 
-Stepper Motor Drive
- 
-The EasyDriver is a simple to use stepper motor driver, compatible with anything that can output a digital 0 to 5V pulse (or 0 to 3.3V pulse if you solder SJ2 closed on the EasyDriver). EasyDriver requires a 7V to 20V supply to power the motor and can power any voltage of stepper motor. The EasyDriver has an on board voltage regulator for the digital interface that can be set to 5V or 3.3V. 
+Stepper Motor Drive:
 
-Breadboard
+![Stepper motor driver](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSX-ErM-YLxXAGrpnkQ9bOgckN7-PDIPmAvmxzCXoKjG9CT201X) 
 
-https://www.mgsuperlabs.co.in/estore/image/cache/data/MGSL/GL-12_Breadboard-500x500.jpg
+The Easy Driver is a simple to use stepper motor driver, compatible with anything that can output a digital 0 to 5V pulse. Easy Driver requires a 7V to 20V supply to power the motor and can power any voltage of stepper motor. The Easy Driver has an on board voltage regulator for the digital interface that can be set to 5V or 3.3V. 
+
+Breadboard:
+
+![Breadboard](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRgpe2R6VmG_W4NBk_INWLbO_wM_6iG5oqk6Uyjg4x_UPk5o3yTFQ)
 
 A breadboard is a construction base for prototyping of electronics. Originally it was literally a bread board, a polished piece of wood used for slicing bread[. In the 1970s the solderless breadboard (a.k.a. plugboard, a terminal array board) became available and nowadays the term "breadboard" is commonly used to refer to these. 
 
-Potentiometerm 10k
+Potentiometer 10k:
+
+![Potentiometer 10k](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQL8FX8Evf2Bytcx9OHRrWWR7ebthEN2oq-soes84dPPNsonVgdVg)
 
 A potentiometer is a three-terminal resistor with a sliding or rotating contact that forms an adjustable voltage divider. If only two terminals are used, one end and the wiper, it acts as a variable resistor or rheostat. 
 The measuring instrument called a potentiometer is essentially a voltage divider used for measuring electric potential (voltage). 
 
-Strand wire
+Strand wire:
+
+![Strand wire](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ-CaiuV52KAnFQkx3rwjPmovXrgTA-17MrENu3VxGNMhJkRUxw)
 
 Stranded wire is composed of a number of small wires bundled or wrapped together to form a larger conductor. Stranded wire is more flexible than solid wire of the same total cross-sectional area. Stranded wire is used when higher resistance to metal fatigue is required. 
 
-LED assorted color
- 
+LED assorted color:
+
+![LED assorted colour](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ2r4_A8oZCKCnxXTsOOJZv1V3huJlLsoIXQk_gxVt6Kj9whpDk2g) 
+
 A light-emitting diode (LED) is a semiconductor light source that emits light when current flows through it. Electrons in the semiconductor recombine with electron holes, releasing energy in the form of photons. This effect is called electron luminescence. The color of the light (corresponding to the energy of the photons) is determined by the energy required for electrons to cross the band gap of the semiconductor.
 
-Servo motor
+Servo motor:
+
+![Servo motor](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTeBQ04RjajtXZrn4StvgnWyzrugA2foO99kjGCFIRNRfVRyeV6sw)
 
 A servomotor is a rotary actuator or linear actuator that allows for precise control of angular or linear position, velocity and acceleration.[1] It consists of a suitable motor coupled to a sensor for position feedback. It also requires a relatively sophisticated controller, often a dedicated module designed specifically for use with servomotors. 
 Servomotors are not a specific class of motor although the term servomotor is often used to refer to a motor suitable for use in a closed-loop control system. 
 
-Jump wire
+Jump wire:
+
+![Jump wire](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRpeeWIAIE3RVo8qU_AcSHczkh7Bp_f6srzcqmdMD4fXYm-_61D)
 
 A jump wire  is an electrical wire, or group of them in a cable, with a connector or pin at each end  which is normally used to interconnect the components of a breadboard or other prototype or test circuit, internally or with other equipment or components, without soldering.
 
 
-Adapter                                                                                   
+Adapter:                                                                                   
 
-An ,DC adapter is a type of external power supply, often enclosed in a case similar to an AC plug. Other common names include plug pack, plug-in adapter, adapter block, domestic mains adapter, line power adapter, wall wart, power brick, and power adapter. Adapters for battery-powered equipment may be described as chargers or rechargers. 
+![Adapter](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTzYHmv-_pB0jC2Yzu3p0ixDLKVvHJ_F92rGr5KbQ1SBhUH1aJC)
+
+An DC adapter is a type of external power supply, often enclosed in a case similar to an AC plug. Other common names include plug pack, plug-in adapter, adapter block, domestic mains adapter, line power adapter, wall wart, power brick, and power adapter. Adapters for battery-powered equipment may be described as chargers or rechargers. 
 
 |S.no|componants or parts used |Mecaninism/working Priciple Identified|
 |----|-------------------------|--------------------------------------|
@@ -170,17 +198,18 @@ An ,DC adapter is a type of external power supply, often enclosed in a case simi
 |9|led|used as an indicator|
 |10|servo motor|used in mechanical rotations|
 
-Direct solutions
 
-DIRECT SOLUTION:
+Direct solutions:
 
 https://youtu.be/LIyJ41T0A70
 
 This machine is widely used in temples .By this video we can see the working process of the machine.
 
+
 COST ESTIMATION:
 
 The cost estimation for the project is: Rs  4000/-.
+
 
 REFERENCES:
 
