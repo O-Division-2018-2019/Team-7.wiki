@@ -1,4 +1,5 @@
 Gathering pertinent information
+
 HISTORY:
 
 This paper presents a history of robotic musical instruments that are performed by motors, solenoids, and gears. Automatic mechanical musical instruments from pianos, to turntables, to percussion, to plucked and bowed strings to wind and horns are presented. Quotes from interviews with a number of artists, engineers, and scientists who have built robotic instruments are included. Personal motivations, skill required for building musical robots, as well as future directions of the field of study are also discussed.
@@ -143,7 +144,8 @@ An ,DC adapter is a type of external power supply, often enclosed in a case simi
 
 
 |sl.no|componants or parts used|Mecaninism/working Priciple Identified|
-|-----|Electroinics|Mechanical|---------------------------------------|
+|-----|------------------------|---------------------------------------|
+||electrical/mechanical||
 |1|Arduino|                   |Required for programming and controlling|
 |2|Adaptor|                   |Used to supply required amount of electricity|
 |3|       | motor driver      |Used for mechanical rotations|
