@@ -1,4 +1,4 @@
-Gathering pertinent information
+# Gathering pertinent information
 
 **History**:
 
