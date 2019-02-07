@@ -87,7 +87,7 @@ Table 3:Pair-wise comparison chart(PCC)
 
 Problem Definition Version 1.2
 
-To design a robotic drum which is portable and made for indoor play which of specified size and audible around 2 meters which can be used by professionals in a given time and budget constraint. 
+To design a robotic drum which is portable and made for indoor play ,which of specified size and weigh around 600 grams and audible around 2 meters which can be used by professionals in a given time and budget constraint. 
 
 ### Functions
 
@@ -122,4 +122,4 @@ Rank:
 
 Problem Definition Version 1.3
 
-To design wireless control robotic drum of two beats which is portable and made for indoor play which is of specified size and can be operated within a 5 meters with audibility around 2 meters used by professionals in a given time and budget constraint.
+To design wireless control robotic drum of two beats which is portable and made for indoor play ,which is of specified size and can be operated within a 5 meters with audibility around 2 meters used by professionals in a given time and budget constraint.
