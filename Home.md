@@ -101,6 +101,8 @@ A MIDI controller is a device that lets you control a whole set of virtual instr
 **Aurdino:**
 
 ![aurdino](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSi8GPToEs7omCkwtDWBWoC0XsJfvBLUwiaGZ5WiFA1jnyIEAQ)
+       
+ image[1],Arduino
 
 Arduino board designs use a variety of microprocessors and controllers. The boards are equipped with sets of digital and analog input/output (I/O) pins that may be interfaced to various expansion boards or breadboards (shields) and other circuits. The boards feature serial communications interfaces, including Universal Serial Bus (USB) on some models, which are also used for loading programs from personal computers. The microcontrollers are typically programmed using a dialect of features from the programming languages C and C++. In addition to using traditional compiler toolchains, the Arduino project provides an integrated development environment (IDE) based on the Processing language project. 
 
@@ -109,11 +111,15 @@ Arduino board designs use a variety of microprocessors and controllers. The boar
 
 ![IR Sensor](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRSzgBvfUm8Le_HRdM-8HLD2gC0j_aeS_yc1GPRDFk_JuBg6K-n)
 
+image[2],IR Sensor
+
 An infrared sensor is an electronic device, that emits in order to sense some aspects of the surroundings. An IR sensor can measure the heat of an object as well as detects the motion.These types of sensors measures only infrared radiation, rather than emitting it that is called as a passive IR sensor.
 
 **DC Motor:**
 
 ![DC-Motor](https://d2drzakx2pq6fl.cloudfront.net/production/products/14427/large/r140-1-dot-5-3v-10000-rpm-brushed-dc-motor-6128352716.jpg?1525930390)
+
+image[3],DC Motor
 
 A DC motor is any of a class of rotary electrical machines that converts direct current electrical energy into mechanical energy. The most common types rely on the forces produced by magnetic fields. Nearly all types of DC motors have some internal mechanism, either electromechanical or electronic, to periodically change the direction of current flow in part of the motor. 
 
@@ -121,17 +127,23 @@ A DC motor is any of a class of rotary electrical machines that converts direct 
 
 ![Wire Cutter](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRjXIgGjU4RXFB8Jvfv5eB-FCJ4fJ-8NjvaA8BkHg-nfdQX36PBDw)
 
+image[4],Wire cutter 
+
 A US-style simple manual wire stripper is a pair of opposing blades much like scissors or wire cutters. The addition of a center notch makes it easier to cut the insulation without cutting the wire. This type of wire stripper is used by rotating it around the insulation while applying pressure in order to make a cut around the insulation. 
 
 **Resistance box: **
 
 ![Resistance box](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTDkY5WLzIYXwqcfBee9kTjhA38CtBmiCW53Ipzse5rMWDQERHOrw)
 
+image[5],Resistance Box
+
 The box which contains the resistors of different values for estimating and comparing the resistance is known as the resistance box. The accuracy of the resistance box is very high. The main application of the resistance box is to control the specific value of current to flow through the circuit.
 
 **Stepper motor:**
 
 ![Stepper motor](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQr3iRoFewpvmhRCc0-gmTKAmUHivgJoxORZgdDldzIyTeJsJqHuw)
+
+image[6],Stepper Motor
 
 A stepper motor or step motor or stepping motor is a brushless DC electric motor that divides a full rotation into a number of equal steps. The motor's position can then be commanded to move and hold at one of these steps without any position sensor for feedback (an open-loop controller), as long as the motor is carefully sized to the application in respect to torque and speed. 
 Switched reluctance motors are very large stepping motors with a reduced pole count, and generally are closed-loop commutated. 
@@ -140,17 +152,23 @@ Switched reluctance motors are very large stepping motors with a reduced pole co
 
 ![Stepper motor driver](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSX-ErM-YLxXAGrpnkQ9bOgckN7-PDIPmAvmxzCXoKjG9CT201X) 
 
+image[7],Stepper Motor Drive
+
 The Easy Driver is a simple to use stepper motor driver, compatible with anything that can output a digital 0 to 5V pulse. Easy Driver requires a 7V to 20V supply to power the motor and can power any voltage of stepper motor. The Easy Driver has an on board voltage regulator for the digital interface that can be set to 5V or 3.3V. 
 
 **Breadboard:**
 
 ![Breadboard](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRgpe2R6VmG_W4NBk_INWLbO_wM_6iG5oqk6Uyjg4x_UPk5o3yTFQ)
 
+image[8],Breadboard
+
 A breadboard is a construction base for prototyping of electronics. Originally it was literally a bread board, a polished piece of wood used for slicing bread[. In the 1970s the solderless breadboard (a.k.a. plugboard, a terminal array board) became available and nowadays the term "breadboard" is commonly used to refer to these. 
 
 **Potentiometer 10k:**
 
 ![Potentiometer 10k](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQL8FX8Evf2Bytcx9OHRrWWR7ebthEN2oq-soes84dPPNsonVgdVg)
+
+image[9],potentiometer
 
 A potentiometer is a three-terminal resistor with a sliding or rotating contact that forms an adjustable voltage divider. If only two terminals are used, one end and the wiper, it acts as a variable resistor or rheostat. 
 The measuring instrument called a potentiometer is essentially a voltage divider used for measuring electric potential (voltage). 
@@ -159,17 +177,23 @@ The measuring instrument called a potentiometer is essentially a voltage divider
 
 ![Strand wire](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ-CaiuV52KAnFQkx3rwjPmovXrgTA-17MrENu3VxGNMhJkRUxw)
 
+image[10],strand Wire
+
 Stranded wire is composed of a number of small wires bundled or wrapped together to form a larger conductor. Stranded wire is more flexible than solid wire of the same total cross-sectional area. Stranded wire is used when higher resistance to metal fatigue is required. 
 
 **LED assorted color:**
 
 ![LED assorted colour](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ2r4_A8oZCKCnxXTsOOJZv1V3huJlLsoIXQk_gxVt6Kj9whpDk2g) 
 
+image[11],Led lights
+
 A light-emitting diode (LED) is a semiconductor light source that emits light when current flows through it. Electrons in the semiconductor recombine with electron holes, releasing energy in the form of photons. This effect is called electron luminescence. The color of the light (corresponding to the energy of the photons) is determined by the energy required for electrons to cross the band gap of the semiconductor.
 
 **Servo motor:**
 
 ![Servo motor](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTeBQ04RjajtXZrn4StvgnWyzrugA2foO99kjGCFIRNRfVRyeV6sw)
+
+image[12],Servo Meter
 
 A servomotor is a rotary actuator or linear actuator that allows for precise control of angular or linear position, velocity and acceleration.[1] It consists of a suitable motor coupled to a sensor for position feedback. It also requires a relatively sophisticated controller, often a dedicated module designed specifically for use with servomotors. 
 Servomotors are not a specific class of motor although the term servomotor is often used to refer to a motor suitable for use in a closed-loop control system. 
@@ -178,12 +202,16 @@ Servomotors are not a specific class of motor although the term servomotor is of
 
 ![Jump wire](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRpeeWIAIE3RVo8qU_AcSHczkh7Bp_f6srzcqmdMD4fXYm-_61D)
 
+image[12],Jumper Wire
+
 A jumper wire  is an electrical wire, or group of them in a cable, with a connector or pin at each end  which is normally used to interconnect the components of a breadboard or other prototype or test circuit, internally or with other equipment or components, without soldering.
 
 
 **Adapter:**                                                                          
 
 ![Adapter](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTzYHmv-_pB0jC2Yzu3p0ixDLKVvHJ_F92rGr5KbQ1SBhUH1aJC)
+
+image[13],Adapter
 
 An DC adapter is a type of external power supply, often enclosed in a case similar to an AC plug. Other common names include plug pack, plug-in adapter, adapter block, domestic mains adapter, line power adapter, wall wart, power brick, and power adapter. Adapters for battery-powered equipment may be described as chargers or rechargers. 
 
