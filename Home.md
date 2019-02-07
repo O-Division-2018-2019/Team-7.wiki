@@ -8,19 +8,20 @@ This paper presents a history of robotic musical instruments that are performed 
  
 **Wikipedia**:
 
+https://en.wikipedia.org/wiki/Don_Cuco_El_Guapo
+
 Compressor head is a project of Berlin-based artist Frank Barnes and collaborators Markus Kolb and Stock Plum consisting of a robot band that plays on real electric and acoustic instruments. The robots are made from recycled parts and are controlled by a MIDI sequencer. 
 
-https://en.wikipedia.org/wiki/Don_Cuco_El_Guapo
+
+http://guyhoffman.com/shimon-robotic-musician/
 
 "Don Cuco El Guapo" is a pianist robot designed and built at the department of microelectronics of the Universidad Autónoma de Puebla, Mexico in 1992.
 The exterior of the robot was designed by sculptor Gloria Erika Weimer and is made of a crystal clear plastic, its body is 1.97 m tall and weighs 130 kg. 
 
-http://guyhoffman.com/shimon-robotic-musician/
-
-Shimon is a robotic musician built to explore and research robotic musical improvisation in human-robot joint ensembles.The robot is used in research at the Georgia Institute of Technology, and in musical performances worldwide.
 
 https://youtu.be/0YpZnVCiMiU
 
+Shimon is a robotic musician built to explore and research robotic musical improvisation in human-robot joint ensembles.The robot is used in research at the Georgia Institute of Technology, and in musical performances worldwide.
 
 **Youtube**:
 
@@ -220,14 +221,14 @@ An DC adapter is a type of external power supply, often enclosed in a case simil
 
 |S.no|componants or parts used |Mecaninism/working Priciple Identified|
 |----|-------------------------|--------------------------------------|
-|1|Arduino|Required for programming and controlling|
-|2|Adaptor|Used to supply required amount of electricity|
-|3|motor driver|Used for mechanical rotations|
-|4|bread board |used to connect all the wires|                                                                |5|Wires|Used to connect various components|                                                                        |6|battery Plug|Plug is used to get the electricity|
-|7|Battery 9V|used as a source of electricity|              |
-|8|switches|Used to connect and disconnect the circuits|
-|9|led|used as an indicator|
-|10|servo motor|used in mechanical rotations|
+|1|Arduino(Electrical)|Required for programming and controlling|
+|2|Adaptor(Electrical)|Used to supply required amount of electricity|
+|3|Motor Driver(Mechanical)|Used for mechanical rotations|
+|4|Bread Board(Electrical)|used to connect all the wires|                                                                |5|Wires(Electrical)|Used to connect various components|                                                                        |6|Battery Plug(Electrical)|Plug is used to get the electricity|
+|7|Battery 9V(Electrical)|used as a source of electricity|              |
+|8|Switches(Electrical)|Used to connect and disconnect the circuits|
+|9|LED(Electrical)|used as an indicator|
+|10|Servo Motor(Mechanical)|used in mechanical rotations|
 
 
 **Direct solutions:**
