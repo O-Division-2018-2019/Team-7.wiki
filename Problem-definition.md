@@ -3,7 +3,7 @@
 
  1. Need Statement:"ROBOT MUSICIAN"
 
-1.  Designers: Vishwajitt S Kamat , Sunil S Vijapur , Suhas S N , Vinay Mathad
+1.  Designers: Vishwajitt S Kamat , Sunil S Vijapur , Suhas S Nadakattin , Vinay Mathad
 
 1.  Client: Vinay sir
 
