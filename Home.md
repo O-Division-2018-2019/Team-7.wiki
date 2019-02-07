@@ -9,13 +9,16 @@ This paper presents a history of robotic musical instruments that are performed 
 **Wikipedia**:
 
 Compressor head is a project of Berlin-based artist Frank Barnes and collaborators Markus Kolb and Stock Plum consisting of a robot band that plays on real electric and acoustic instruments. The robots are made from recycled parts and are controlled by a MIDI sequencer. 
+
 https://en.wikipedia.org/wiki/Don_Cuco_El_Guapo
 
 "Don Cuco El Guapo" is a pianist robot designed and built at the department of microelectronics of the Universidad Autónoma de Puebla, Mexico in 1992.
 The exterior of the robot was designed by sculptor Gloria Erika Weimer and is made of a crystal clear plastic, its body is 1.97 m tall and weighs 130 kg. 
+
 http://guyhoffman.com/shimon-robotic-musician/
 
 Shimon is a robotic musician built to explore and research robotic musical improvisation in human-robot joint ensembles.The robot is used in research at the Georgia Institute of Technology, and in musical performances worldwide.
+
 https://youtu.be/0YpZnVCiMiU
 
 
