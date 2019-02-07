@@ -174,11 +174,11 @@ A light-emitting diode (LED) is a semiconductor light source that emits light wh
 A servomotor is a rotary actuator or linear actuator that allows for precise control of angular or linear position, velocity and acceleration.[1] It consists of a suitable motor coupled to a sensor for position feedback. It also requires a relatively sophisticated controller, often a dedicated module designed specifically for use with servomotors. 
 Servomotors are not a specific class of motor although the term servomotor is often used to refer to a motor suitable for use in a closed-loop control system. 
 
-**Jump wire:**
+**Jumper wire:**
 
 ![Jump wire](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRpeeWIAIE3RVo8qU_AcSHczkh7Bp_f6srzcqmdMD4fXYm-_61D)
 
-A jump wire  is an electrical wire, or group of them in a cable, with a connector or pin at each end  which is normally used to interconnect the components of a breadboard or other prototype or test circuit, internally or with other equipment or components, without soldering.
+A jumper wire  is an electrical wire, or group of them in a cable, with a connector or pin at each end  which is normally used to interconnect the components of a breadboard or other prototype or test circuit, internally or with other equipment or components, without soldering.
 
 
 **Adapter:**                                                                          
