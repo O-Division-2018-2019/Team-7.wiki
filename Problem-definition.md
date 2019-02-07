@@ -9,7 +9,7 @@
 
 1.  User:Professionals
 
-Table 1:Questions
+### Table 1:Questions
 
 |Questions such as                                                     |Answers     |objective/constraint/function|                       
 |----------------------------------------------------------------------|-------|---|            
@@ -35,7 +35,7 @@ Table 1:Questions
 1. It should be designed to use Indoor
 1. It should be designed to use by professionals
 
-Table 2:Pair-wise comparison chart(PCC) 
+### Table 2:Pair-wise comparison chart(PCC) 
 
 |SCORE|OBJECTIVES        |INSTUMENTS TO PLAY|PORTABLE|PLACE|TYPE OF USER|
 |-----|------------------|------------------|--------|-----|------------|         
@@ -44,14 +44,14 @@ Table 2:Pair-wise comparison chart(PCC)
 |  1  |PLACE             |       0          |    0   |  -  |     1      |
 |  0  |TYPE OF USER      |       0          |    0   |  0  |     -      | 
 
-Rank:
+### Rank:
 
 1. Instrument to play
 1. portable
 1. place
 1. Type of user
 
-Problem Definition Version 1.1
+### Problem Definition Version 1.1
 
 To design a robotic drum  which is portable and used indoor and by professionals.
 
@@ -67,7 +67,7 @@ To design a robotic drum  which is portable and used indoor and by professionals
 
 1. The weight of the bot should be not more than 600 grams.
 
-Table 3:Pair-wise comparison chart(PCC) 
+### Table 3:Pair-wise comparison chart(PCC) 
 
 |Score|Constraints|Budget|size|audio range|time|Weight|
 |-----|-----------|------|----|-----------|----|------|      
@@ -77,7 +77,7 @@ Table 3:Pair-wise comparison chart(PCC)
 |  0  |time       |  0   |  0 |  0        | -  |  0   |
 |  2  |Weight     |  0   |  0 |  0        | 1  |  -   |
 
- Rank:
+ ### Rank:
 
 1. Budget
 1. Size
@@ -85,7 +85,7 @@ Table 3:Pair-wise comparison chart(PCC)
 1. Audio range
 1. Time
 
-Problem Definition Version 1.2
+### Problem Definition Version 1.2
 
 To design a robotic drum which is portable and made for indoor play ,which of specified size and weigh around 600 grams and audible around 2 meters which can be used by professionals in a given time and budget constraint. 
 
@@ -102,7 +102,7 @@ To design a robotic drum which is portable and made for indoor play ,which of sp
 1. The bot can change the speed of beats  
 
 
-Table 4:Pair-wise comparison chart(PCC) 
+### Table 4:Pair-wise comparison chart(PCC) 
 
 |Score|Functions    |wireless|no.of sticks|range|volume control|speed of beat|
 |-----|-------------|--------|------------|-----|---------------|-------------|
@@ -112,7 +112,7 @@ Table 4:Pair-wise comparison chart(PCC)
 |  2  |volume control|   0   |     0      |  1  |  -            |      1      |
 |  0  |speed of beat|   0    |     0      |  0  |  0            |      -      |
 
-Rank:
+### Rank:
 
 1. wireless
 1. Beat
@@ -120,6 +120,6 @@ Rank:
 1. range
 1. speed of beat
 
-Problem Definition Version 1.3
+### Problem Definition Version 1.3
 
 To design wireless control robotic drum of two beats which is portable and made for indoor play ,which is of specified size and can be operated within a 5 meters with audibility around 2 meters used by professionals in a given time and budget constraint.
