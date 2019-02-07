@@ -9,6 +9,7 @@
 
 1.  User:Professionals
 
+Table 1:Questions
 
 |Questions such as                                                     |Answers     |objective/constraint/function|                       
 |----------------------------------------------------------------------|-------|---|            
@@ -27,7 +28,14 @@
 |Do you want to control the volume of the robot | yes|F|
 |Do you want to control speed of the beat|yes|F|
 
-PCC TABLES:
+### Objectives
+
+1. It should play the drums and plates
+1. It should be Portable
+1. It should be designed to use Indoor
+1. It should be designed to use by professionals
+
+Table 2:Pair-wise comparison chart(PCC) 
 
 |SCORE|OBJECTIVES        |INSTUMENTS TO PLAY|PORTABLE|PLACE|TYPE OF USER|
 |-----|------------------|------------------|--------|-----|------------|         
@@ -46,6 +54,20 @@ Rank:
 Problem Definition Version 1.1
 
 To design a robotic drum  which is portable and used indoor and by professionals.
+
+### Constraints
+
+1. Cost of the bot should be less than Rs.4000/-
+
+1. Size of the bot should be around 40cm in length 20 cm in width 20 cm in height.
+
+1. The Audio Range should be 2 meters. 
+
+1. The time within which the bot should be ready is within 3 months
+
+1. The weight of the bot should be not more than 600 grams.
+
+Table 3:Pair-wise comparison chart(PCC) 
 
 |Score|Constraints|Budget|size|audio range|time|Weight|
 |-----|-----------|------|----|-----------|----|------|      
@@ -66,6 +88,21 @@ To design a robotic drum  which is portable and used indoor and by professionals
 Problem Definition Version 1.2
 
 To design a robotic drum which is portable and made for indoor play which of specified size and audible around 2 meters which can be used by professionals in a given time and budget constraint. 
+
+### Functions
+
+1. The bot should have wireless control to power on and off
+
+1. The bot should have more than 1 beat(at least 2)
+
+1. The bot can be controlled within a range of 5 meter radius
+
+1. The bot has the choice to control volume
+
+1. The bot can change the speed of beats  
+
+
+Table 4:Pair-wise comparison chart(PCC) 
 
 |Score|Functions    |wireless|no.of sticks|range|volume control|speed of beat|
 |-----|-------------|--------|------------|-----|---------------|-------------|
