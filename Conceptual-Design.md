@@ -10,7 +10,9 @@ FUNCTIONS:
  	
 1. The bot can change the speed of beats. - Speed changing
 
+FUNCTIONAL TREE
 
+![FUNCTIONAL TREE](![screenshot 22](https://user-images.githubusercontent.com/47131158/52896308-de68da80-31eb-11e9-92ae-43f9ac27cbfd.png))
     
 ## Morphological Table 
 
