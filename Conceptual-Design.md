@@ -1,4 +1,6 @@
-![black](https://mail.google.com/mail/u/0?ui=2&ik=66173cc206&attid=0.1&permmsgid=msg-f:1625595540441115250&th=168f46880073aa72&view=att&disp=safe&realattid=1625595506187042816-local0)
+![black](![screenshot 24](https://user-images.githubusercontent.com/47131158/52896262-37843e80-31eb-11e9-8385-35229ac768de.png))
+
+FUNCTIONS:
 
 1. The bot should have wireless control to power on and off. - Wireless Control
  	
@@ -7,6 +9,7 @@
 1. The bot should have more than 1 beat (at least 2). - Playing beats
  	
 1. The bot can change the speed of beats. - Speed changing
+
 
     
 ## Morphological Table 
