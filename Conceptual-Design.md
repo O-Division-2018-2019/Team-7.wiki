@@ -1,5 +1,4 @@
-
-
+![black](![screenshot 24](https://user-images.githubusercontent.com/47131158/52967482-3c561780-33d0-11e9-89cd-55be109abaa8.png))
 FUNCTIONS:
 
 1. The bot should have wireless control to power on and off. - Wireless Control
