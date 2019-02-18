@@ -1,4 +1,4 @@
-![screenshot 24](https://user-images.githubusercontent.com/47131158/52896262-37843e80-31eb-11e9-8385-35229ac768de.png))
+
 
 FUNCTIONS:
 
