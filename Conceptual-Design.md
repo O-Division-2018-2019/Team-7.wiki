@@ -1,4 +1,6 @@
-![black](![screenshot 24](https://user-images.githubusercontent.com/47131158/52967482-3c561780-33d0-11e9-89cd-55be109abaa8.png))
+                                              BLACK BOX
+
+![screenshot 24](https://user-images.githubusercontent.com/47131158/52967482-3c561780-33d0-11e9-89cd-55be109abaa8.png)
 FUNCTIONS:
 
 1. The bot should have wireless control to power on and off. - Wireless Control
@@ -11,7 +13,8 @@ FUNCTIONS:
 
 FUNCTIONAL TREE
 
-![FUNCTIONAL TREE](![screenshot 22](https://user-images.githubusercontent.com/47131158/52896308-de68da80-31eb-11e9-92ae-43f9ac27cbfd.png))
+![screenshot 29](https://user-images.githubusercontent.com/47131158/52967639-af5f8e00-33d0-11e9-8a17-c668a731a493.png)
+
     
 ## Morphological Table 
 
