@@ -18,6 +18,6 @@ FUNCTIONAL TREE
 
 |sl.no|Functions|M1|M2|M3|M4|
 |-----|---------|--|--|--|--|
-|1|Wireless control|Bluetooth|wifi|App|-|
-|2|Indication|led Light|Buzzer|vibrator|-|
-|3|Two beat |Cam mechanism|||-|
+|1|Wireless Control|Bluetooth|Wifi|-|
+|2|Indication|Led Light|Buzzer|Vibrator|-|
+|3|Two Beats|Cam Mechanism|Rack and Pinion|-|
