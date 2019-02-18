@@ -1,4 +1,4 @@
-![black](![screenshot 24](https://user-images.githubusercontent.com/47131158/52896262-37843e80-31eb-11e9-8385-35229ac768de.png))
+![screenshot 24](https://user-images.githubusercontent.com/47131158/52896262-37843e80-31eb-11e9-8385-35229ac768de.png))
 
 FUNCTIONS:
 
@@ -20,5 +20,4 @@ FUNCTIONAL TREE
 |-----|---------|--|--|--|--|
 |1|Wireless control|Bluetooth|wifi|App|-|
 |2|Indication|led Light|Buzzer|vibrator|-|
-|3|Two beat |DC motor|servo motor|stepper Motor|-|
-|4|speed of beats|BLDC Motor|servo Motor|stepper Motor|-|
+|3|Two beat |Cam mechanism|||-|
