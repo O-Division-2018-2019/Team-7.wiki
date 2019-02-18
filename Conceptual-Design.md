@@ -1,4 +1,4 @@
-                                              BLACK BOX
+BLACK BOX
 
 ![screenshot 24](https://user-images.githubusercontent.com/47131158/52967482-3c561780-33d0-11e9-89cd-55be109abaa8.png)
 FUNCTIONS:
@@ -14,6 +14,10 @@ FUNCTIONS:
 FUNCTIONAL TREE
 
 ![screenshot 29](https://user-images.githubusercontent.com/47131158/52967639-af5f8e00-33d0-11e9-8a17-c668a731a493.png)
+
+GLASS BOX
+
+![untitled](https://user-images.githubusercontent.com/47131158/52967813-3d3b7900-33d1-11e9-8136-627a73358a0f.png)
 
     
 ## Morphological Table 
