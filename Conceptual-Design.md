@@ -22,7 +22,22 @@
 
 ![untitled](https://user-images.githubusercontent.com/47131158/52967813-3d3b7900-33d1-11e9-8136-627a73358a0f.png)
 
-    
+User action vs System behaviour
+
+|User Action|System Behaviour|
+|-----------|----------------|
+|Turn on The Machine|-|
+|-|The indicator is turned on|
+|User gives the command|-|
+|-|System validates the command|
+|-|System run the code|
+|-|Play the music|
+|User gives the command to change the speed|-|
+|-|System changes the speed on the beats|
+|User gives the command to stop|-|
+|-|Stops the machine|
+
+  
 ## Morphological Table 
 
 |sl.no|Functions|M1|M2|M3|M4|
