@@ -46,3 +46,7 @@ User action vs System behaviour
 |2|Indication|Led Light|Buzzer|Vibrator|-|
 |3|Two Beats|Cam Mechanism|Rack and Pinion|Servo motor|-|
 
+### Concept 1
+
+![img_0118](https://user-images.githubusercontent.com/47130859/52991789-3b56d180-3434-11e9-8f91-6a4daba2c175.JPG)
+
