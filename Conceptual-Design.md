@@ -2,7 +2,7 @@
 
 ## BLACK BOX
 
-![screenshot 24](https://user-images.githubusercontent.com/47131158/52967482-3c561780-33d0-11e9-89cd-55be109abaa8.png)
+![screenshot 24](https://user-images.githubusercontent.com/47131158/53144564-c4037800-35c2-11e9-989b-1ade8207e9cd.png)
 
 ## FUNCTIONS:
 
