@@ -4,8 +4,8 @@
 |----------|---------|
 |Instrument|9|
 |Portable|7|
-|size|5|
-|place|2|
+|Size|5|
+|Place|2|
 |Entertainment|1|
 
 ## PUGH CHART
@@ -59,9 +59,9 @@ The Best design selected is: Design Idea 2
 
 Sub System
 
-![screenshot 39](https://user-images.githubusercontent.com/47131158/53144287-aaadfc00-35c1-11e9-8152-41328b8ca3e1.png)
 
-![screenshot 40](https://user-images.githubusercontent.com/47131158/53144386-1728fb00-35c2-11e9-99b1-fae7680fc7fd.png)
+
+
 
 
 
