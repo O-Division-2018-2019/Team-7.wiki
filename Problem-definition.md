@@ -46,7 +46,7 @@
 |  4  |INSTUMENTS TO PLAY|        -         |    1   |  1  |     1      |  1 |
 |  2  |PORTABLE          |       0          |    -   |  1  |     1      |  0 |
 |  1  |PLACE             |       0          |    0   |  -  |     1      |  0 |
-|  0  |PURPOSE           |       0          |    0   |  0  |     -      |  0 |
+|  0  |ENTERTAINMENT     |       0          |    0   |  0  |     -      |  0 |
 |  3  |SIZE              |       0          |    1   |  1  |     1      |  - |
 
 ### Rank:
@@ -54,7 +54,7 @@
 1. Instrument to play.
 1. Portable.
 1. Place.
-1. Purpose.
+1. Entertainment.
 1. size
 
 ### Problem Definition Version 1.1
