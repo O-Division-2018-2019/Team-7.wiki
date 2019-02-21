@@ -56,3 +56,6 @@ The Best design selected is: Design Idea 2
 ||Size|+||
 ||Place|0||
 ||Entertainment|--||
+
+Sub System
+
