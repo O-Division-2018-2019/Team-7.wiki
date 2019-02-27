@@ -59,6 +59,8 @@ The Best design selected is: Design Idea 2
 
 ## Selected Design
 
+![img_0118](https://user-images.githubusercontent.com/47130859/53530218-2b667e00-3b15-11e9-84b7-678baba03d3c.JPG)
+
 ## Sub System
 
 ![screenshot 39](https://user-images.githubusercontent.com/47131158/53513343-f2b1af00-3aea-11e9-834b-2b6874903543.png)
@@ -69,23 +71,30 @@ The Best design selected is: Design Idea 2
 ||Subsystem 1||
 |-|---------|-|
 ||Subsystem 2|Subsystem 3|
-|Energy Interaction|||
-|Data Interaction|||
-|Material Interaction|||
-|Spatial Interaction|||
+|Energy Interaction|Yes|Yes|
+|Data Interaction|Yes|Yes|
+|Material Interaction|No|No|
+|Spatial Interaction||No|No|
+
+Explanation:
+1. There is Energy Interaction between subsystem 1 and 2 as electrical energy is converted to light energy.
+1. There is Energy Interaction between subsystem 1 and 3 as electrical energy is converted to sound energy.
+1. There is Data Interaction between subsystem 1 with subsystem 2 and 3 because both the subsystem starts its process depending upon the input given by subsystem 1.
+1. There is no material flow from subsystem 1 to subsystem 2 and 3 so there no material Interaction.
+1. There is no spatial Interaction between the subsystem 1 with subsystem 2 and 3 as there is no moving parts between the subsystems 
 
 ||Subsystem 2||
 |-|---------|-|
 ||Subsystem 1|Subsystem 3|
-|Energy Interaction|||
-|Data Interaction|||
-|Material Interaction|||
-|Spatial Interaction|||
+|Energy Interaction|No|No|
+|Data Interaction|No|No|
+|Material Interaction|No|No|
+|Spatial Interaction|No|No|
 
 ||Subsystem 3||
 |-|---------|-|
 ||Subsystem 1|Subsystem 2|
-|Energy Interaction|||
-|Data Interaction|||
-|Material Interaction|||
-|Spatial Interaction|||
+|Energy Interaction|No|No|
+|Data Interaction|Yes|No|
+|Material Interaction|No|No|
+|Spatial Interaction|No|No|
