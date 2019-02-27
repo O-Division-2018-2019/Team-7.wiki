@@ -57,15 +57,35 @@ The Best design selected is: Design Idea 2
 ||Place|DATUM||
 ||Entertainment|DATUM||
 
+## Selected Design
+
 ## Sub System
 
 ![screenshot 39](https://user-images.githubusercontent.com/47131158/53513343-f2b1af00-3aea-11e9-834b-2b6874903543.png)
 
 ![screenshot 40](https://user-images.githubusercontent.com/47131158/53513400-196fe580-3aeb-11e9-88ef-e5c5bd585b01.png)
 
+## System Interaction Details Table
+||Subsystem 1||
+|-|---------|-|
+||Subsystem 2|Subsystem 3|
+|Energy Interaction|||
+|Data Interaction|||
+|Material Interaction|||
+|Spatial Interaction|||
 
+||Subsystem 2||
+|-|---------|-|
+||Subsystem 1|Subsystem 3|
+|Energy Interaction|||
+|Data Interaction|||
+|Material Interaction|||
+|Spatial Interaction|||
 
-
-
-
-
+||Subsystem 3||
+|-|---------|-|
+||Subsystem 1|Subsystem 2|
+|Energy Interaction|||
+|Data Interaction|||
+|Material Interaction|||
+|Spatial Interaction|||
