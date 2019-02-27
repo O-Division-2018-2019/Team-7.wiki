@@ -35,29 +35,29 @@ The Best design selected is: Design Idea 2
 
 |Design Idea No.2|Objective|Score given|Justification|
 |---------------|---------|-----------|-------------|
-||Instrument|0||
-||Portable|+||
-||Size|0||
-||Place|0||
-||Entertainment|++||
+||Instrument|+|It do not have cymbals|
+||Portable|+|It is easy to carry compared to the datum because the instruments are compact|
+||Size|+|The size of the instruments is small|
+||Place|-|It cannot be used for many applications|
+||Entertainment|++|It has material of different material which gives sharp and clean music|
 
 |Design Idea No.3|Objective|Score given|Justification|
 |---------------|---------|-----------|-------------|
-||Instrument|||
-||Portable|||
-||Size|||
-||Place|||
-||Entertainment|||
+||Instrument|0|It is as same as datum|
+||Portable|0|It has the large size as datum so it is difficult to carry|
+||Size|0|The size of the machine is same as datum |
+||Place|--|The application of the instrument cannot be done in many places|
+||Entertainment|-|In this machine only specific tunes can be played|
 
 |Design Idea No.4|Objective|Score given|Justification|
 |---------------|---------|-----------|-------------|
-||Instrument|0||
-||Portable|0||
-||Size|+||
-||Place|0||
-||Entertainment|--||
+||Instrument|DATUM||
+||Portable|DATUM||
+||Size|DATUM||
+||Place|DATUM||
+||Entertainment|DATUM||
 
-Sub System
+## Sub System
 
 
 
