@@ -61,6 +61,8 @@ The Best design selected is: Design Idea 2
 
 ![screenshot 39](https://user-images.githubusercontent.com/47131158/53513343-f2b1af00-3aea-11e9-834b-2b6874903543.png)
 
+![screenshot 40](https://user-images.githubusercontent.com/47131158/53513400-196fe580-3aeb-11e9-88ef-e5c5bd585b01.png)
+
 
 
 
