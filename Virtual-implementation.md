@@ -1,5 +1,7 @@
 Circuit diagram
 
+![Screenshot 2019-03-14 at 10 08 43 AM](https://user-images.githubusercontent.com/47130859/54331746-67373280-4641-11e9-8378-52c93a64217d.png)
+
 
 Flow Chart
 
