@@ -1,17 +1,20 @@
-Bill of materials
+# Bill of materials
 |sl.no|equipments|specification|quantity|
 |-----|----------|-------------|--------|
-||Arduino with cable||Mega 2560|1|
-||Two relay channel||2|
-||single strand wire pocket||as per required|
-||Male to male wire||as per required|
-||Female to female wire||as per required|
-||Male to female wire||as per required|
-||Breadboard|440 pts|1|
-||wire stripper||1|
-||Metal servo|MG995|2|
-||Adaptor|12V|1|
-||Drums||2|
-||cymbals||1|
-||sticks||2|
-||c cloumns||3| 
+|1|Arduino with cable|Mega 2560|1|
+|2|Two relay channel|-|2|
+|3|Single strand wire pocket|-|as per required|
+|4|Male to male wire|-|as per required|
+|5|Female to female wire|-|as per required|
+|6|Male to female wire|-|as per required|
+|7|Breadboard|440 pts|1|
+|8|Wire stripper|-|1|
+|9|Metal servo|MG995|2|
+|10|Adaptor|12V|1|
+|11|Drums|-|2|
+|12|Cymbals|-|1|
+|13|Sticks|-|2|
+|14|C columns|-|3| 
+|15|Rectangular cover|-|as per required|
+|16|Resistor|1 Kohm|1|
+|17|Led light||1|
