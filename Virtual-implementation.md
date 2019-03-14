@@ -1,3 +1,6 @@
+
+
+
 # Bill of materials
 |sl.no|equipments|specification|quantity|
 |-----|----------|-------------|--------|
