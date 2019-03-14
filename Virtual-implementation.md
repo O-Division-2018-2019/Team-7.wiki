@@ -2,6 +2,10 @@ Circuit diagram
 
 ![Screenshot_2019-03-11-17-02-20](https://user-images.githubusercontent.com/47130859/54331079-546f2e80-463e-11e9-8bd8-985b5990cce7.png)
 
+Flow Chart
+
+![Screenshot 2019-03-14 at 9 54 08 AM](https://user-images.githubusercontent.com/47130859/54331279-54236300-463f-11e9-93cb-6ead139cb401.png)
+
 
 ***
 
