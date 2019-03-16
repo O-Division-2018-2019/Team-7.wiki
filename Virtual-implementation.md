@@ -2,8 +2,12 @@ Circuit diagram
 
 ![Screenshot 2019-03-14 at 10 08 43 AM](https://user-images.githubusercontent.com/47130859/54331746-67373280-4641-11e9-8378-52c93a64217d.png)
 
+User input
 
-Flow Chart
+
+![Screenshot (4)](https://user-images.githubusercontent.com/47131158/54471899-6f7ca280-47e6-11e9-99fa-62b4e9f6159b.png)
+
+
 
 ![Screenshot 2019-03-14 at 9 54 08 AM](https://user-images.githubusercontent.com/47130859/54331279-54236300-463f-11e9-93cb-6ead139cb401.png)
 
