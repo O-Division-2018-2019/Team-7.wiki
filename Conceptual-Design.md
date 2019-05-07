@@ -52,3 +52,4 @@ User action vs System behaviour
 
 ### concept 2
 
+![IMG_0638](https://user-images.githubusercontent.com/47130859/57266919-c3479180-709b-11e9-8535-702b98892d18.JPG)
