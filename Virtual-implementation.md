@@ -1,6 +1,6 @@
 Circuit diagram
 
-![Screenshot 2019-03-14 at 10 08 43 AM](https://user-images.githubusercontent.com/47130859/54331746-67373280-4641-11e9-8378-52c93a64217d.png)
+![Screenshot 2019-05-08 at 9 01 31 AM](https://user-images.githubusercontent.com/47130859/57347449-fb200900-716f-11e9-90d5-32f0da63bcb0.png)
 
 User input
 
