@@ -35,3 +35,6 @@ User input
 |15|Rectangular cover|-|as per required|
 |16|Resistor|1 Kohm|1|
 |17|Led light||1|
+
+## BOM
+
