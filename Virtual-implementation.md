@@ -38,3 +38,4 @@ User input
 
 ## BOM
 
+![IMG_0670](https://user-images.githubusercontent.com/47130859/57347184-03c40f80-716f-11e9-84cc-5a5592a201d7.JPG)
